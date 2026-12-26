@@ -1,0 +1,13 @@
+{
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
+  "hideThinkingBlock": true,
+  "defaultTools": [
+    "+codemode"
+  ],
+  "packages": [
+    "npm:pi-open-tui",
+    "npm:pi-web-access"
+  ],
+  "theme": "dark"
+}

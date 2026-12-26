@@ -20,6 +20,7 @@
 | 分类 | Skill | 平台 |
 | --- | --- | --- |
 | IDE | [`setup-zed`](./ide/setup-zed/SKILL.md) | macOS / Linux / Windows |
+| Agent | [`setup-pi`](./agent/setup-pi/SKILL.md) | macOS / Linux / Windows |
 
 后续分类：
 

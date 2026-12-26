@@ -1,0 +1,31 @@
+{
+  "searchRouting": {
+    "providers": [
+      "exa",
+      "deepseek",
+      "openai",
+      "brave",
+      "parallel",
+      "tinyfish",
+      "searchinfinity",
+      "querit",
+      "tavily",
+      "firecrawl",
+      "jina",
+      "kagi",
+      "bocha",
+      "ollama",
+      "perplexity",
+      "gemini"
+    ],
+    "fallbackOn": [
+      "transient",
+      "quota",
+      "network",
+      "invalid-response",
+      "unsupported",
+      "empty",
+      "domain-miss"
+    ]
+  }
+}
