@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "header": true,
-  "inlineFooter": false,
+  "inlineFooter": true,
   "copyButtons": true,
   "settingsLanguage": "zh",
   "cursorStyle": "block",
