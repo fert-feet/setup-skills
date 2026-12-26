@@ -1,0 +1,30 @@
+{
+  "name": "pi-open-tui",
+  "version": "0.5.1",
+  "files": {
+    "extensions/open-tui/config.ts": {
+      "base": "a78f3d533fd36a7cd8b108436c0f02ca26eff83982f0ddc47e4e8818b6337140",
+      "overlay": "c832bc779e9b98c1dcf587b20cb144e209d8ae3feec617f162848b3885854055"
+    },
+    "extensions/open-tui/deepseek-pricing.ts": {
+      "base": null,
+      "overlay": "a3092ce7d3322d4659b023160996855046f591d939a7098e176486fcf3dcfa48"
+    },
+    "extensions/open-tui/footer.ts": {
+      "base": "a8b38a066eca9cd4dc966ca67426dcd446400ab62e092140047a8536a971ae39",
+      "overlay": "f541d545fa848bb4ca252ee07b717e263f63c3222004e216814ff2331d498f8f"
+    },
+    "extensions/open-tui/index.ts": {
+      "base": "11719971fc7ce2494e3b13889cc1b66aca3568f0ccdda8ab194850940ea2df89",
+      "overlay": "7637904833376b6f71b8d79e78ae7745ecc17d70db9f53012eb53fe58c9c2e2d"
+    },
+    "extensions/open-tui/state.ts": {
+      "base": "452766678d8f73bcf353870c7ed2ad47edbe6287951abe6ddce7f6cc1e2ed3a1",
+      "overlay": "2b227cad056744404d4f630517d2ab2d0807dc97049521993ab77e28ec3e6075"
+    },
+    "extensions/open-tui/telemetry.ts": {
+      "base": "25c6e0bf776f7b20c7b7011fc4e3b96a92a1cb95f47bd02d9963226426e89d93",
+      "overlay": "c5c454326d1f16b283e2f2c33ebc0bb82ee468f4222e803b1b3c78f564b82f58"
+    }
+  }
+}
