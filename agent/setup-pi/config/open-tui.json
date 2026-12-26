@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "header": true,
-  "inlineFooter": true,
+  "inlineFooter": false,
   "copyButtons": true,
   "settingsLanguage": "zh",
   "cursorStyle": "block",
@@ -44,7 +44,7 @@
   },
   "toolView": {
     "mode": "minimal",
-    "extensionTools": false,
+    "extensionTools": true,
     "exclude": []
   }
 }

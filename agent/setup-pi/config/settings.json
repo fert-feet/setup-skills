@@ -4,7 +4,8 @@
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-open-tui",
-    "npm:pi-web-access"
+    "npm:pi-web-access",
+    "npm:pi-fabric"
   ],
   "hideThinkingBlock": true,
   "terminal": {
