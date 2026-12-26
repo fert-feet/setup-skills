@@ -3,3 +3,6 @@
 *.mdb
 __pycache__/
 *.pyc
+
+# Local Pi / fabric runtime state
+.pi/
