@@ -1,0 +1,27 @@
+# Herdr Core (`hc`) 配置模板 —— 归档自 `hc --skill` 手册（0.1.23）
+# 本机实际尚未创建 ~/.config/herdr-core/config.toml（hc 用内置默认值）。
+# 部署：复制为 ~/.config/herdr-core/config.toml 后取消注释所需项。
+# Windows 路径：%APPDATA%\herdr-core\config.toml
+# 配置无效时：该次投递用默认值，并在 core.log 记录一次配置错误。
+# 修改在下次读取/生效点生效（shell 于下次启动终端时生效）。
+
+# 向终端发送/父 Agent 留言前，等待未完成草稿的秒数（自用户最后一次按键起算，默认 60）。
+# 0 表示只等安静停顿。须为有限秒数（负数视为 0）。环境变量 HC_DRAFT_MS 为测试兜底。
+# draft_wait = 5
+
+# false: hc 不自行输入任何内容（不发便签、不给消息加 <hc> 标签）。默认 true。
+# notes = false
+
+# 新终端与恢复终端使用的 shell（每项一个参数）；缺省用登录 shell / 系统默认。
+# shell = ["nu"]
+
+# 恢复丢失终端时，在其替换程序上方显示上次保存的屏幕（分隔线隔开），默认 false。
+# restore_screen = true
+
+# New worktree 的默认目录；与 app 的 settings.json worktrees.directory 对齐（app 不读本文件）。
+# [worktrees]
+# directory = "~/.herdr/worktrees"
+
+# 自定义角色模板目录（本文件只说明；模板是单独的 Markdown）：
+#   ~/.config/herdr-core/templates/<name>.md
+#   frontmatter: name / description / command（含模型），正文为指令。

@@ -21,7 +21,7 @@
 | --- | --- | --- |
 | IDE | [`setup-zed`](./ide/setup-zed/SKILL.md) | macOS / Linux / Windows |
 | Agent | [`setup-pi`](./agent/setup-pi/SKILL.md) | macOS / Linux / Windows |
-| ADE | [`herdr-core`](./ade/herdr-core/SKILL.md) | macOS / Linux |
+| ADE | [`herdr`](./ade/herdr/SKILL.md) | macOS / Linux |
 | Role Explanation | [`pi-router`](./role-explanation/pi-router/SKILL.md) | macOS / Linux |
 
 后续分类：
@@ -30,7 +30,7 @@
 ide/              # zed、vscode、cursor、jetbrains ...
 terminal/         # ghostty、zsh、powershell ...
 agent/            # codex、claude、pi ...
-ade/              # AI/Agentic Development Environment（herdr-core 等）
+ade/              # AI/Agentic Development Environment（Herdr app + herdr-core 等）
 role-explanation/ # agent 角色说明（router / 子 Agent 等），只归档文档与模板
 ```
 
