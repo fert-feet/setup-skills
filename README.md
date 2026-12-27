@@ -1,10 +1,10 @@
 # setup-skills
 
-按应用组织的配置技能集合：需要配置哪个应用，就用对应的 skill。
+按应用组织（或在 `role-explanation/` 下说明 agent 角色）的配置技能集合：需要配置哪个应用，就用对应的 skill。
 
 每个 skill 自包含，内部结构按应用自由定制；对外只保留最小契约：
 
-1. 目录名即 skill 名，位于 `ide/`、`terminal/`、`agent/` 等分类目录下。
+1. 目录名即 skill 名，位于 `ide/`、`terminal/`、`agent/`、`role-explanation/` 等分类目录下。
 2. 必须有 `SKILL.md`：触发条件、支持平台、前提、限制和用法。
 3. 必须有一个明确的执行入口（脚本或明确写出的命令），让 AI agent 不需要猜。
 
@@ -21,13 +21,15 @@
 | --- | --- | --- |
 | IDE | [`setup-zed`](./ide/setup-zed/SKILL.md) | macOS / Linux / Windows |
 | Agent | [`setup-pi`](./agent/setup-pi/SKILL.md) | macOS / Linux / Windows |
+| Role Explanation | [`pi-router`](./role-explanation/pi-router/SKILL.md) | macOS / Linux |
 
 后续分类：
 
 ```text
-ide/        # zed、vscode、cursor、jetbrains ...
-terminal/   # ghostty、zsh、powershell ...
-agent/      # codex、claude、pi ...
+ide/              # zed、vscode、cursor、jetbrains ...
+terminal/         # ghostty、zsh、powershell ...
+agent/            # codex、claude、pi ...
+role-explanation/ # agent 角色说明（router / 子 Agent 等），只归档文档与模板
 ```
 
 ## 新增一个 skill
