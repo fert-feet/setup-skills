@@ -348,7 +348,7 @@ const FOOTER_ANCHORS: Record<FooterLayoutMode, Record<1 | 2, Record<FooterSide, 
 		2: { left: ["model"], right: ["tokens", "cost"] },
 	},
 	inline: {
-		1: { left: ["sessionName", "git"], right: ["cwd", "hostname", "runtime", "timer", "context"] },
+		1: { left: ["cwd", "sessionName", "git"], right: ["hostname", "runtime", "timer", "context"] },
 		2: { left: ["model"], right: ["tokens", "cost"] },
 	},
 };
@@ -469,7 +469,7 @@ function renderFooterContent(
 				return `${cwdPrefix}${accent(full ? truncatePath(safeCwd, pathWidth) : truncateToWidth(safeBasename, pathWidth, "..."))}`;
 			},
 		});
-		inlineTopRightParts.push(leftParts.at(-1)!);
+		inlineTopLeftParts.push(leftParts.at(-1)!);
 		builtins.cwd = leftParts.at(-1)!;
 	}
 	if (segments.hostname) {
@@ -541,7 +541,7 @@ function renderFooterContent(
 	if (contextText) {
 		// Context sheds with runtime, before git/session/host/timer/cwd.
 		allParts.push({ text: contextText, compactText: contextCompact, priority: 0 });
-		// Context stays at the far right; cwd is the first item in this group.
+		// Context stays at the far right; cwd stays beside Git on the left.
 		inlineTopRightParts.push({ text: contextText, compactText: contextCompact, priority: 0 });
 		builtins.context = allParts.at(-1)!;
 	}

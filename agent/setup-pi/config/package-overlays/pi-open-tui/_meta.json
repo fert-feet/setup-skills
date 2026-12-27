@@ -12,7 +12,7 @@
     },
     "extensions/open-tui/footer.ts": {
       "base": "a8b38a066eca9cd4dc966ca67426dcd446400ab62e092140047a8536a971ae39",
-      "overlay": "f541d545fa848bb4ca252ee07b717e263f63c3222004e216814ff2331d498f8f"
+      "overlay": "0aa11b94e8249fd27670c6c3cf5aaf4073d9f8b8d26d8b512a3c5198054d1248"
     },
     "extensions/open-tui/index.ts": {
       "base": "11719971fc7ce2494e3b13889cc1b66aca3568f0ccdda8ab194850940ea2df89",
