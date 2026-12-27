@@ -11,5 +11,8 @@
   "terminal": {
     "showImages": true
   },
-  "theme": "system"
+  "theme": "dark",
+  "defaultTools": [
+    "+codemode"
+  ]
 }
