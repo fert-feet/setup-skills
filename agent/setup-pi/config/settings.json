@@ -3,7 +3,7 @@
   "defaultModel": "deepseek-flash",
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
-    "npm:pi-open-tui",
+    "npm:pi-open-tui@0.5.2",
     "npm:pi-web-access",
     "npm:pi-cache-optimizer"
   ],

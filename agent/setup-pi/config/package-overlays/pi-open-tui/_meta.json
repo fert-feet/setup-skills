@@ -1,22 +1,22 @@
 {
   "name": "pi-open-tui",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "files": {
     "extensions/open-tui/config.ts": {
-      "base": "a78f3d533fd36a7cd8b108436c0f02ca26eff83982f0ddc47e4e8818b6337140",
-      "overlay": "c832bc779e9b98c1dcf587b20cb144e209d8ae3feec617f162848b3885854055"
+      "base": "fc9ed2c1ec70e6c4664c0d6b27df529524552434b810b2e2acaf31e0f332e6b4",
+      "overlay": "089d172a9a42f299e44a1ea700be1d4bf88a76050507128343519f8d95293bcc"
     },
     "extensions/open-tui/deepseek-pricing.ts": {
       "base": null,
       "overlay": "a3092ce7d3322d4659b023160996855046f591d939a7098e176486fcf3dcfa48"
     },
     "extensions/open-tui/footer.ts": {
-      "base": "a8b38a066eca9cd4dc966ca67426dcd446400ab62e092140047a8536a971ae39",
-      "overlay": "0aa11b94e8249fd27670c6c3cf5aaf4073d9f8b8d26d8b512a3c5198054d1248"
+      "base": "ef789420b6678995f29f7c1d778083db783f240da81d7565bb73c1dd71aada72",
+      "overlay": "3b3e2c976d28813cea19eeffbb7f544308f87350c4ec0cfb77ba55afe3916f3b"
     },
     "extensions/open-tui/index.ts": {
-      "base": "11719971fc7ce2494e3b13889cc1b66aca3568f0ccdda8ab194850940ea2df89",
-      "overlay": "7637904833376b6f71b8d79e78ae7745ecc17d70db9f53012eb53fe58c9c2e2d"
+      "base": "b1674956229780a72a86f982d867f81c1a328ee6a8312f27fdf7a362b87c3dfa",
+      "overlay": "e8235849dc16e26f540a17e97b0b580746c9c2e7464f855ff3fd881bf7b6fa16"
     },
     "extensions/open-tui/state.ts": {
       "base": "452766678d8f73bcf353870c7ed2ad47edbe6287951abe6ddce7f6cc1e2ed3a1",
