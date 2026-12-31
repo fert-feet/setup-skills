@@ -110,10 +110,24 @@ def save_state(state: dict) -> None:
     os.replace(tmp, STATE_FILE)
 
 
+def hash_payload(path: Path) -> bytes:
+    """Bytes used for hashing: text is normalized to LF, binary is raw.
+
+    Git checkouts with core.autocrlf=true (Windows) rewrite text files to
+    CRLF while the machine side stays LF; normalizing makes hashes match
+    regardless of checkout line endings. Overlay *_meta.json hashes are
+    recorded on LF content, so this keeps them stable cross-platform.
+    """
+    data = path.read_bytes()
+    if b"\x00" in data:
+        return data
+    return data.replace(b"\r\n", b"\n")
+
+
 def sha256_file(path: Path) -> str | None:
     if not path.is_file():
         return None
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(hash_payload(path)).hexdigest()
 
 
 def semantic_hash(path: Path, rel: str) -> str:
@@ -128,7 +142,7 @@ def semantic_hash(path: Path, rel: str) -> str:
             obj.pop(key, None)
         data = json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
         return hashlib.sha256(data).hexdigest()
-    return hashlib.sha256(path.read_bytes()).hexdigest()
+    return hashlib.sha256(hash_payload(path)).hexdigest()
 
 
 def walk_tree(root: Path, trees: list[str], skip_managed: bool) -> dict[str, Path]:

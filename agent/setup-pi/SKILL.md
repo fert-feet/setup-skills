@@ -56,9 +56,9 @@ config/package-overlays/<包名>/
   - 包未安装（`package-missing`）：跳过并提示；先启动 Pi 或执行 `pi update --extensions` 安装插件，再重新 apply。
   - 文件是上游原始内容（哈希等于 `_meta.json` 的 `base`）：备份后用 overlay 覆盖。
   - 版本不匹配（`version-mismatch`）或文件已被进一步改动（`drift`）：默认中止，先重新 `capture-package` 或确认后 `--force`。
-- 建议在 `settings.json` 的 `packages` 中给改动过的包固定版本（如 `npm:pi-open-tui@0.5.1`），避免自动升级后 overlay 版本失配。
+- 建议在 `settings.json` 的 `packages` 中给改动过的包固定版本（如 `npm:pi-open-tui@0.5.2`），避免自动升级后 overlay 版本失配。
 
-当前已记录：`pi-open-tui@0.5.1` 的本地修改（`extensions/open-tui/` 下 6 个文件，包括 CNY 费用换算与 DeepSeek 价格逻辑）。
+当前已记录：`pi-open-tui@0.5.2` 的本地修改（`extensions/open-tui/` 下 7 个文件，包括 CNY 费用换算与 DeepSeek 价格逻辑、Working 字样的 shimmer 动画）。
 
 ## 有意不同步
 

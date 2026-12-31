@@ -25,6 +25,10 @@
     "extensions/open-tui/telemetry.ts": {
       "base": "25c6e0bf776f7b20c7b7011fc4e3b96a92a1cb95f47bd02d9963226426e89d93",
       "overlay": "c5c454326d1f16b283e2f2c33ebc0bb82ee468f4222e803b1b3c78f564b82f58"
+    },
+    "extensions/open-tui/tool-group.ts": {
+      "base": "7f2c86b4db8d92ee2f23176e1685c4f07ee457f51a97283df29350af1e4864ac",
+      "overlay": "50af2c6043fcb69c32576a17c1b6c7c03e65dd10af73a4ea2698c4d09a6c8f0b"
     }
   }
 }

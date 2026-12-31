@@ -5,7 +5,8 @@
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:pi-open-tui@0.5.2",
     "npm:pi-web-access",
-    "npm:pi-cache-optimizer"
+    "git:github.com/muzhi-xie/penro-loop",
+    "npm:pi-subagents"
   ],
   "hideThinkingBlock": true,
   "terminal": {
