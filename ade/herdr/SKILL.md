@@ -1,6 +1,6 @@
 ---
 name: herdr
-description: 备份、恢复或检查 Herdr 桌面应用（herdr-app / Herdr.app）与 herdr-core（hc）的配置：settings.json、keys.json、自定义 layouts 与 themes、config.toml 模板，以及 herdr-core 角色 skill。当用户要求配置/同步 Herdr 应用、键盘、布局、主题，或迁移到新机器时使用。支持 macOS / Linux（本机为 macOS）。
+description: 备份、恢复或检查 Herdr 桌面应用（herdr-app / Herdr.app）与 herdr-core（hc）的配置：settings.json、keys.json、自定义 layouts 与 themes、config.toml 模板。herdr-core 角色 skill 由 global-skills/setup-agent-skills 管理。当用户要求配置/同步 Herdr 应用、键盘、布局、主题，或迁移到新机器时使用。支持 macOS / Linux（本机为 macOS）。
 ---
 
 # herdr（Herdr 应用配置包）
@@ -8,7 +8,8 @@ description: 备份、恢复或检查 Herdr 桌面应用（herdr-app / Herdr.app
 本目录归档 **Herdr 应用**（不只 herdr-core skill）：`config/` 是仓库侧配置本体，按目标路径分目录。核心资产：
 - `config/herdr-app/` → `~/.config/herdr-app/`（Herdr 桌面 app 的用户配置）
 - `config/herdr-core/` → `~/.config/herdr-core/`（herdr-core `hc` CLI 的配置）
-- `config/skills/herdr-core/SKILL.md` → `~/.agents/skills/herdr-core/SKILL.md`（或 `~/.pi/agent/skills/herdr-core/`，上游 herdr-core skill）
+
+> herdr-core 角色 skill 已迁到 `global-skills/setup-agent-skills/config/skills/herdr-core/`，统一由该包同步到 `~/.agents/skills/`。
 
 本机实测版本：Herdr.app `0.1.21`（bundle id `dev.herdr.app`，`/Applications/Herdr.app`）；herdr-core `hc 0.1.23`。
 
@@ -21,19 +22,17 @@ description: 备份、恢复或检查 Herdr 桌面应用（herdr-app / Herdr.app
 | `config/herdr-app/layouts/ghostty.json` | `~/.config/herdr-app/layouts/ghostty.json` | **自定义布局**（由 main.json 派生：window_blur、theme=catppuccin-frappe、透明色板、标题 Ghostty），热加载 |
 | `config/herdr-app/themes/catppuccin-frappe.json` | `~/.config/herdr-app/themes/catppuccin-frappe.json` | **自定义主题**（被 ghostty 布局引用） |
 | `config/herdr-core/config.toml.example` | `~/.config/herdr-core/config.toml` | **模板**（本机无实际 config.toml；仅按 `hc --skill` 列出已文档化键位） |
-| `config/skills/herdr-core/SKILL.md` | `~/.agents/skills/herdr-core/SKILL.md` | 上游 herdr-core skill 正文 + 部署注记 |
 
 ## 部署 / 恢复
 
 以 `$HOME` 为根（不要用软链接）：
 
 ```sh
-mkdir -p ~/.config/herdr-app/layouts ~/.config/herdr-app/themes ~/.agents/skills/herdr-core
+mkdir -p ~/.config/herdr-app/layouts ~/.config/herdr-app/themes
 cp config/herdr-app/settings.json ~/.config/herdr-app/
 cp config/herdr-app/keys.json ~/.config/herdr-app/
 cp config/herdr-app/layouts/ghostty.json ~/.config/herdr-app/layouts/
 cp config/herdr-app/themes/catppuccin-frappe.json ~/.config/herdr-app/themes/
-cp config/skills/herdr-core/SKILL.md ~/.agents/skills/herdr-core/
 # 可选：启用 herdr-core 配置模板
 mkdir -p ~/.config/herdr-core && cp config/herdr-core/config.toml.example ~/.config/herdr-core/config.toml
 ```

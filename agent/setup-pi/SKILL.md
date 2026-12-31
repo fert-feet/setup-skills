@@ -70,7 +70,7 @@ config/package-overlays/<包名>/
 - `install/`、`bin/`：Pi 自身安装与占位程序。
 - `npm/`：由 settings 中的 `packages` 自动安装的依赖；不提交 `node_modules` 整目录，用户改动通过 `package-overlays/` 记录。
 - `pi-web-access/` 等插件自己的运行期状态目录。
-- `~/.agents/skills/`：跨 agent 共享 skills 目录，由对应工具或单独的 skill 管理。
+- `~/.agents/skills/`：跨 agent 共享 skills 目录，由 `global-skills/setup-agent-skills` 管理。
 - 任意 `.pebrel-managed` 标记的文件/目录（由 Pebrel 自动生成）。
 - 项目级 `.pi/settings.json` 等配置（随项目仓库管理）。
 
