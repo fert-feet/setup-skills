@@ -2,20 +2,20 @@
   "note": "第三方 skill 只记录来源与内容哈希，不存正文；status 发现本机内容变化时提示，capture 刷新哈希。",
   "skills": {
     "create-verification-skill": {
-      "source": "unknown",
-      "note": "第三方 skill，安装来源待补",
+      "source": "https://github.com/cursor/plugins/tree/main/pstack",
+      "note": "来自 cursor/plugins 的 pstack 插件",
       "files": {
-        "SKILL.md": "eebbb33a0be8a07750f06a46c0704b383199e15cfb45c18050066777d6d71be6",
+        "SKILL.md": "c18b8796022dc22ecefb9d67855d6f25c56c8995ec8b67829a829af265609c62",
         "references/feature-map-example/create-note.md": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
         "references/feature-map-example/README.md": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
         "references/feature-map-example/search.md": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823"
       }
     },
     "maintain-verification-skill": {
-      "source": "unknown",
-      "note": "第三方 skill，安装来源待补",
+      "source": "https://github.com/cursor/plugins/tree/main/pstack",
+      "note": "来自 cursor/plugins 的 pstack 插件",
       "files": {
-        "SKILL.md": "014d7fd610fb4f74fe48da488037522176d3c460dfe69c16179903eccae3b5c4"
+        "SKILL.md": "3eb7d49675104d913994f33f34114d20297694fd097cff22d20bf087cdf621ec"
       }
     },
     "modern-web-guidance": {
@@ -243,8 +243,8 @@
       }
     },
     "unslop": {
-      "source": "unknown",
-      "note": "第三方 skill，安装来源待补",
+      "source": "https://github.com/cursor/plugins/tree/main/pstack",
+      "note": "来自 cursor/plugins 的 pstack 插件",
       "files": {
         "SKILL.md": "2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0"
       }
